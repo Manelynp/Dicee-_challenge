@@ -4,7 +4,7 @@ A simple dice game created as part of my learning journey through Angela Yu's We
 
 ## 🌐 Live Preview
 
-👉 [View My Online CV](https://manelynp.github.io/Dicee-_challenge/)
+👉 [Live Demo](https://manelynp.github.io/Dicee-_challenge/)
 
 
 ## 🎲 About the Project
