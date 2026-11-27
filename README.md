@@ -6,6 +6,7 @@ A simple dice game created as part of my learning journey through Angela Yu's We
 
 👉 [View My Online CV](https://manelynp.github.io/Dicee-_challenge/)
 
+
 ## 🎲 About the Project
 
 Dicee is a small JavaScript project that simulates rolling two dice.
